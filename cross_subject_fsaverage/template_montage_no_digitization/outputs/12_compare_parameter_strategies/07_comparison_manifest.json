@@ -1,0 +1,17 @@
+{
+  "input_sha256": {
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_fsaverage/template_montage_no_digitization/outputs/11_pooled_no_digitization/fsaverage/01_execution_status.csv": "3c534fcd05f5e2188a76c428d1ee6fb0c2ae19353432beb0a3e9e451cffdc46b",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_fsaverage/template_montage_no_digitization/outputs/04_evaluate_diagnostics/01_run_level_diagnostics.csv": "e23ebb6cf5c85a06f16b4f5267874b4711b0d0ddf27f95f1d727f6775fdf7ecf",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_fsaverage/template_montage_no_digitization/outputs/04_evaluate_diagnostics/02_ground_truth_diagnostic_reference.csv": "94edc08170af586401a772426c9b8dc248967d18f94bcc4b8a9803d852968249",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_fsaverage/template_montage_no_digitization/outputs/02_template_forward_assumed_v1/01_forward_manifest.json": "aa15e5a86c46c4112f0144537d294efc93c3e71d5a535d8a6af82d9badc39d3a",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_fsaverage/template_montage_no_digitization/outputs/11_pooled_no_digitization/fsaverage/06_frozen_run_manifest.json": "a4b32e44270ef5bed3f8debb7658367abdf0a3d33e57583e74766506462077e6",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_fsaverage/template_montage_no_digitization/scripts/12_compare_parameter_strategies.py": "a925c1d12982b931656fcd9c248af7d7aabb7903f3ec20c2df85bb7e7b437bb6"
+  },
+  "forward_sha256": "566403dc5a9c8ea486d6b556b97ca96d934b799c68b2ab59d2ac211a97bcd289",
+  "planned_units": 732,
+  "matched_units": 729,
+  "single_reference_policy": "median of all six successful fits",
+  "endpoint": "unregistered template HEAD to test HEAD diagnostic distance in mm",
+  "pooled_assessment": "in_sample",
+  "localization_error_valid": false
+}

@@ -1,0 +1,40 @@
+method,strategy,planned_fits,passed_fits,failed_fits,available_run_method_units,matched_run_method_units
+All methods,Pooled,732,732,0,732,729
+MNE,Pooled,61,61,0,61,61
+dSPM,Pooled,61,61,0,61,61
+sLORETA,Pooled,61,61,0,61,61
+eLORETA,Pooled,61,61,0,61,61
+Continuous-ECD,Pooled,61,61,0,61,61
+RAP-MUSIC,Pooled,61,61,0,61,61
+LCMV,Pooled,61,61,0,61,61
+MxNE,Pooled,61,61,0,61,61
+irMxNE,Pooled,61,61,0,61,61
+Gamma-MAP,Pooled,61,61,0,61,58
+Champagne,Pooled,61,61,0,61,61
+SESAME,Pooled,61,61,0,61,61
+All methods,LOSO,732,732,0,732,729
+MNE,LOSO,61,61,0,61,61
+dSPM,LOSO,61,61,0,61,61
+sLORETA,LOSO,61,61,0,61,61
+eLORETA,LOSO,61,61,0,61,61
+Continuous-ECD,LOSO,61,61,0,61,61
+RAP-MUSIC,LOSO,61,61,0,61,61
+LCMV,LOSO,61,61,0,61,61
+MxNE,LOSO,61,61,0,61,61
+irMxNE,LOSO,61,61,0,61,61
+Gamma-MAP,LOSO,61,61,0,61,58
+Champagne,LOSO,61,61,0,61,61
+SESAME,LOSO,61,61,0,61,61
+All methods,Single Reference,4392,4387,5,729,729
+MNE,Single Reference,366,366,0,61,61
+dSPM,Single Reference,366,366,0,61,61
+sLORETA,Single Reference,366,366,0,61,61
+eLORETA,Single Reference,366,366,0,61,61
+Continuous-ECD,Single Reference,366,366,0,61,61
+RAP-MUSIC,Single Reference,366,366,0,61,61
+LCMV,Single Reference,366,366,0,61,61
+MxNE,Single Reference,366,366,0,61,61
+irMxNE,Single Reference,366,366,0,61,61
+Gamma-MAP,Single Reference,366,361,5,58,58
+Champagne,Single Reference,366,366,0,61,61
+SESAME,Single Reference,366,366,0,61,61

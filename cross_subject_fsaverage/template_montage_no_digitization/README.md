@@ -47,6 +47,9 @@ Script 08 exports no-warp-style summary statistics for the exact Figure 08 data.
 
 ## Run Script 01 locally
 
+For the pooled all-subject parameter experiment, see
+[Script 11 and its run commands](POOLED_PARAMETERS.md).
+
 From the repository root:
 
 ```bash

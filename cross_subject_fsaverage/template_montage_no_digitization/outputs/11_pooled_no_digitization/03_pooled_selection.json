@@ -1,0 +1,462 @@
+{
+  "subjects": [
+    "sub-01",
+    "sub-02",
+    "sub-03",
+    "sub-04",
+    "sub-05",
+    "sub-06",
+    "sub-07"
+  ],
+  "runs": [
+    [
+      "sub-01",
+      "run-01"
+    ],
+    [
+      "sub-01",
+      "run-02"
+    ],
+    [
+      "sub-01",
+      "run-03"
+    ],
+    [
+      "sub-01",
+      "run-04"
+    ],
+    [
+      "sub-01",
+      "run-05"
+    ],
+    [
+      "sub-01",
+      "run-06"
+    ],
+    [
+      "sub-01",
+      "run-07"
+    ],
+    [
+      "sub-01",
+      "run-08"
+    ],
+    [
+      "sub-01",
+      "run-09"
+    ],
+    [
+      "sub-01",
+      "run-10"
+    ],
+    [
+      "sub-01",
+      "run-11"
+    ],
+    [
+      "sub-02",
+      "run-01"
+    ],
+    [
+      "sub-02",
+      "run-02"
+    ],
+    [
+      "sub-02",
+      "run-03"
+    ],
+    [
+      "sub-02",
+      "run-04"
+    ],
+    [
+      "sub-02",
+      "run-05"
+    ],
+    [
+      "sub-02",
+      "run-06"
+    ],
+    [
+      "sub-03",
+      "run-01"
+    ],
+    [
+      "sub-03",
+      "run-02"
+    ],
+    [
+      "sub-03",
+      "run-03"
+    ],
+    [
+      "sub-03",
+      "run-04"
+    ],
+    [
+      "sub-03",
+      "run-05"
+    ],
+    [
+      "sub-03",
+      "run-06"
+    ],
+    [
+      "sub-03",
+      "run-07"
+    ],
+    [
+      "sub-04",
+      "run-01"
+    ],
+    [
+      "sub-04",
+      "run-02"
+    ],
+    [
+      "sub-04",
+      "run-03"
+    ],
+    [
+      "sub-04",
+      "run-04"
+    ],
+    [
+      "sub-04",
+      "run-05"
+    ],
+    [
+      "sub-04",
+      "run-06"
+    ],
+    [
+      "sub-04",
+      "run-07"
+    ],
+    [
+      "sub-04",
+      "run-08"
+    ],
+    [
+      "sub-04",
+      "run-09"
+    ],
+    [
+      "sub-05",
+      "run-01"
+    ],
+    [
+      "sub-05",
+      "run-02"
+    ],
+    [
+      "sub-05",
+      "run-03"
+    ],
+    [
+      "sub-05",
+      "run-04"
+    ],
+    [
+      "sub-05",
+      "run-05"
+    ],
+    [
+      "sub-05",
+      "run-06"
+    ],
+    [
+      "sub-05",
+      "run-07"
+    ],
+    [
+      "sub-05",
+      "run-08"
+    ],
+    [
+      "sub-05",
+      "run-09"
+    ],
+    [
+      "sub-05",
+      "run-10"
+    ],
+    [
+      "sub-05",
+      "run-11"
+    ],
+    [
+      "sub-05",
+      "run-12"
+    ],
+    [
+      "sub-05",
+      "run-13"
+    ],
+    [
+      "sub-05",
+      "run-14"
+    ],
+    [
+      "sub-06",
+      "run-01"
+    ],
+    [
+      "sub-06",
+      "run-02"
+    ],
+    [
+      "sub-06",
+      "run-03"
+    ],
+    [
+      "sub-06",
+      "run-04"
+    ],
+    [
+      "sub-06",
+      "run-05"
+    ],
+    [
+      "sub-06",
+      "run-06"
+    ],
+    [
+      "sub-06",
+      "run-07"
+    ],
+    [
+      "sub-07",
+      "run-01"
+    ],
+    [
+      "sub-07",
+      "run-02"
+    ],
+    [
+      "sub-07",
+      "run-03"
+    ],
+    [
+      "sub-07",
+      "run-04"
+    ],
+    [
+      "sub-07",
+      "run-05"
+    ],
+    [
+      "sub-07",
+      "run-06"
+    ],
+    [
+      "sub-07",
+      "run-07"
+    ]
+  ],
+  "selection": "mean of seven subject medians",
+  "reliability": "primary-all-pass",
+  "assessment": "in_sample",
+  "input_sha256": {
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_no_warp/source/02_parameter_grids/preparation/01_loso_folds.csv": "e492fd4ecaee1ef41f91c9f9f218401a688423287c08e70395178ed8fe181fed",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_no_warp/source/02_parameter_grids/inputs/05_grid_results.csv": "edc328d7a4319741336ff1ed655d22f6ac323c9b4db8c87fc37a3e2657843d3e",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_no_warp/source/02_parameter_grids/inputs/04_grid_results.csv": "e4a664332aa4e2de4925b123e789ec20c7d0d39967ece08f8a0de37126294c5a",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_no_warp/source/02_parameter_grids/source_manifest.json": "7770dd644ac61b41cb5da3a5568ad517674ff063c4bbf3914a35bb9284c052a0",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_no_warp/source/02_parameter_grids/inputs/06_23_all_next_methods_combined.csv": "dabb674e3b4cddfcf5b95f34ba0e949f222a6ace9da3c317d2b93b0aa6ed2bde",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_no_warp/source/02_parameter_grids/preparation/03_single_reference_cases.csv": "00af2541f19a4a90239ce01ee6a5c924264a11dd8ef4d8a1ee6db779671947c9",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_no_warp/scripts/02_select_loso_parameters.py": "bf5eb32a9dd3024a4854038f02a922bfe9b2778204098458bcb17769ca626316",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_no_warp/scripts/03_run_localization.py": "38227ffb12d04441616947f9b2d6b348cc52dc0d96f28aa84d8b75b7a5924e4a",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_no_warp/source/02_parameter_grids/preparation/07_experiment_manifest.json": "a4cb5c91353cc2d129237af53a74c62f1be407ef8e9b8edbd43029eea9788890",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_no_warp/source/02_parameter_grids/inputs/01_grid_results.csv": "cc3668ca366469005dcfdbb54ab0604007e19b329ad33fe4452f2e9ea169a402",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_no_warp/source/02_parameter_grids/inputs/03_grid_results.csv": "1a504003270c8c8b244785338342d3a4026bb5fb6a759cc40183244a1a7b4d35",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_no_warp/source/02_parameter_grids/inputs/02_grid_results.csv": "0aa9036a2bddac8acc30c0969adfe09f5162767b1237e001a8eb9112d1b082d2",
+    "/home/girvi949/projects/mikulan-localize-mi/cross_subject_fsaverage/template_montage_no_digitization/scripts/11_run_pooled.py": "607facd4bedad04b5d4ae355c8edd4525b91c4b121ef7b88e551b5c9601c7bab"
+  },
+  "configurations": {
+    "MNE": {
+      "configuration_key": "922968e3248d9ddfc1eb",
+      "parameters": {
+        "covariance_tmax_s": -0.05,
+        "covariance_tmin_s": -0.25,
+        "depth": "1",
+        "lambda2": "1",
+        "loose": "0.6",
+        "method_origin": "author",
+        "montage": "128",
+        "snr": "1",
+        "target_tmax_s": 0.002,
+        "target_tmin_s": -0.002
+      }
+    },
+    "dSPM": {
+      "configuration_key": "48a0851d4a96ad1fcdd9",
+      "parameters": {
+        "covariance_tmax_s": -0.05,
+        "covariance_tmin_s": -0.25,
+        "depth": "0.5",
+        "lambda2": "1",
+        "loose": "1",
+        "method_origin": "author",
+        "montage": "128",
+        "snr": "1",
+        "target_tmax_s": 0.002,
+        "target_tmin_s": -0.002
+      }
+    },
+    "sLORETA": {
+      "configuration_key": "0bb14d1e6867c6c9fa78",
+      "parameters": {
+        "covariance_tmax_s": -0.05,
+        "covariance_tmin_s": -0.25,
+        "depth": "0.6",
+        "lambda2": "1",
+        "loose": "0.5",
+        "method_origin": "extension",
+        "montage": "128",
+        "snr": "1",
+        "target_tmax_s": 0.002,
+        "target_tmin_s": -0.002
+      }
+    },
+    "eLORETA": {
+      "configuration_key": "216a06d25ffbf39b653b",
+      "parameters": {
+        "covariance_tmax_s": -0.05,
+        "covariance_tmin_s": -0.25,
+        "depth": "0.2",
+        "lambda2": "1",
+        "loose": "1",
+        "method_origin": "author",
+        "montage": "32",
+        "snr": "1",
+        "target_tmax_s": 0.002,
+        "target_tmin_s": -0.002
+      }
+    },
+    "Continuous-ECD": {
+      "configuration_key": "3633ad1a92ea35c25f8d",
+      "parameters": {
+        "configuration_id": "ecd_min_dist_15",
+        "covariance_tmax_s": -0.05,
+        "covariance_tmin_s": -0.25,
+        "ecd_min_dist_mm": "15",
+        "montage": "128",
+        "target_tmax_s": 0.002,
+        "target_tmin_s": -0.002
+      }
+    },
+    "RAP-MUSIC": {
+      "configuration_key": "722c0e23ec547ebd84cc",
+      "parameters": {
+        "configuration_id": "rap_music_n1",
+        "covariance_tmax_s": -0.05,
+        "covariance_tmin_s": -0.25,
+        "montage": "128",
+        "rap_music_n_dipoles": "1",
+        "target_tmax_s": 0.002,
+        "target_tmin_s": -0.002
+      }
+    },
+    "LCMV": {
+      "configuration_key": "2df7efe07ed5615230d4",
+      "parameters": {
+        "configuration_id": "lcmv_r0.01_w5_diagonal_fixed",
+        "covariance_tmax_s": -0.05,
+        "covariance_tmin_s": -0.25,
+        "lcmv_data_covariance_method": "diagonal_fixed",
+        "lcmv_pick_ori": "max-power",
+        "lcmv_reduce_rank": "true",
+        "lcmv_reg": "0.01",
+        "lcmv_weight_norm": "unit-noise-gain-invariant",
+        "lcmv_window_half_ms": "5",
+        "montage": "32",
+        "target_tmax_s": 0.002,
+        "target_tmin_s": -0.002
+      }
+    },
+    "MxNE": {
+      "configuration_key": "8d62221683127aa19702",
+      "parameters": {
+        "configuration_id": "mxne_a25_l0.9_d1.0",
+        "covariance_tmax_s": -0.05,
+        "covariance_tmin_s": -0.25,
+        "montage": "128",
+        "mxne_alpha": "25",
+        "mxne_depth": "1",
+        "mxne_iterations": "1",
+        "mxne_loose": "0.9",
+        "target_tmax_s": 0.002,
+        "target_tmin_s": -0.002
+      }
+    },
+    "irMxNE": {
+      "configuration_key": "c0192d01cde59d69346d",
+      "parameters": {
+        "covariance_tmax_s": -0.05,
+        "covariance_tmin_s": -0.25,
+        "irmxne_alpha": "25",
+        "irmxne_depth": "1",
+        "irmxne_iterations": "10",
+        "irmxne_loose": "0.7",
+        "irmxne_random_state": "0",
+        "montage": "128",
+        "target_tmax_s": 0.002,
+        "target_tmin_s": -0.002
+      }
+    },
+    "Gamma-MAP": {
+      "configuration_key": "bc55686144482857d6a6",
+      "parameters": {
+        "covariance_tmax_s": -0.05,
+        "covariance_tmin_s": -0.25,
+        "gamma_alpha": "0.25",
+        "gamma_depth": "0.5",
+        "gamma_loose": "0.7",
+        "gamma_maxit": "2000",
+        "gamma_tol": "0.0001",
+        "gamma_update_mode": "1",
+        "gamma_xyz_same_gamma": "true",
+        "montage": "32",
+        "target_tmax_s": 0.002,
+        "target_tmin_s": -0.002
+      }
+    },
+    "Champagne": {
+      "configuration_key": "a4d0eef47286486f15e6",
+      "parameters": {
+        "champagne_alpha": "auto",
+        "champagne_convergence_criterion": "1e-08",
+        "champagne_max_iter": "2000",
+        "champagne_prune": "true",
+        "champagne_pruning_thresh": "0.05",
+        "covariance_tmax_s": -0.05,
+        "covariance_tmin_s": -0.25,
+        "montage": "32",
+        "target_tmax_s": 0.002,
+        "target_tmin_s": -0.002
+      }
+    },
+    "SESAME": {
+      "configuration_key": "ab5778bcffa5d7fdba6f",
+      "parameters": {
+        "covariance_tmax_s": -0.05,
+        "covariance_tmin_s": -0.25,
+        "montage": "128",
+        "sesame_fs": "0.09",
+        "sesame_hyper_q": "true",
+        "sesame_lam": "0.25",
+        "sesame_max_n_dips": "1",
+        "sesame_n_parts": "100",
+        "sesame_random_seed": "0",
+        "target_tmax_s": 0.002,
+        "target_tmin_s": -0.002
+      }
+    }
+  },
+  "relocation": {
+    "source_selection_manifest_sha256": "89f36ee9c4ca9da5aec491f1e88d2a618f54fae5e771974e984f763f7ea35ad4",
+    "original_script": "/home/girvi949/projects/mikulan-localize-mi/localize_mi_average_seven/maskface_template/10_pooled_no_digitization/01_run_pooled.py",
+    "original_script_sha256": "d8647d93a03ca4025c04d8ab466d02ceb459e6244828375fb7517248a3b2fbd6",
+    "pilot_ledger_sha256": "700daca6d8368983c316b1f168dad91b7b054e9b8c7d4085c21dd64fe46ab1ff"
+  }
+}
