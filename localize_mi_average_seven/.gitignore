@@ -1,3 +1,6 @@
 outputs/
 work/
 __pycache__/
+
+# Generated supervisor-comparison reports, figures, and local data links
+/diagnostics/04_supervisor_comparison/run_[0-9]*/
