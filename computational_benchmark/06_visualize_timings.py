@@ -5,8 +5,9 @@ import statistics
 from common import METHODS, RAW, SCENARIOS, STAGES, TOTAL, parser, read_csv, write_csv
 from summary import group_rows, repeated_units
 
-LABELS = ("Within-subject", "LOSO no-warp", "LOSO fsaverage", "LOSO Average-Seven")
+LABELS = ("Within-subject", "Cross-subject", "LOSO fsaverage", "LOSO Average-Seven")
 COLORS = dict(zip(SCENARIOS, ("#0072B2", "#D55E00", "#009E73", "#CC79A7")))
+METHOD_LABELS = {"Continuous-ECD": "ECD"}
 STAGE_LABELS = ("Input preparation", "Inverse reconstruction", "Distance evaluation")
 
 
@@ -18,6 +19,62 @@ def boxplot(ax, series, positions, color, width):
                        medianprops=dict(color="#17202a", linewidth=1.2),
                        whiskerprops=dict(color=color), capprops=dict(color=color),
                        flierprops=dict(marker=".", markersize=2, markeredgecolor=color, alpha=.55))
+
+
+# Method order and styling from the manuscript template-based figure.
+MANUSCRIPT_METHODS = ("MNE", "dSPM", "sLORETA", "eLORETA", "MxNE", "irMxNE",
+                      "Continuous-ECD", "RAP-MUSIC", "LCMV", "Gamma-MAP", "Champagne", "SESAME")
+MANUSCRIPT_COLORS = ("#4C78A8", "#E45756", "#54A24B", "#E377A9", "#EDC442", "#9B86CB",
+                     "#9C6B4E", "#80848A", "#72B5DE", "#F58518", "#804A96", "#A1C76B")
+MANUSCRIPT_MARKERS = ("o", "s", "^", "D", "P", "o", "v", "X", "h", "^", "s", "D")
+DASHED_METHODS = {"irMxNE", "Gamma-MAP", "Champagne", "SESAME"}
+
+
+def manuscript_box(ax, values, position, color):
+    if values:
+        ax.boxplot(values, positions=[position], widths=.55, patch_artist=True, manage_ticks=False,
+                   boxprops={"facecolor": color, "edgecolor": "#202020", "alpha": .82},
+                   medianprops={"color": "#202020", "linewidth": 1.2},
+                   whiskerprops={"color": "#202020"}, capprops={"color": "#202020"},
+                   flierprops={"marker": "o", "markerfacecolor": "none", "markersize": 3,
+                               "markeredgecolor": color, "markeredgewidth": .7})
+
+
+def manuscript_runtime(plt, line_type, groups, units, field, ylabel, directory, stem):
+    values = [row[field] for row in units if row[field] != ""]
+    wrapped = {**METHOD_LABELS, "Gamma-MAP": "Gamma-\nMAP"}
+    palette = dict(zip(MANUSCRIPT_METHODS, MANUSCRIPT_COLORS))
+    handles = [line_type([], [], color=color, marker=marker, label=METHOD_LABELS.get(method, method), linewidth=1.2,
+                         linestyle="--" if method in DASHED_METHODS else "-")
+               for method, color, marker in zip(MANUSCRIPT_METHODS, MANUSCRIPT_COLORS, MANUSCRIPT_MARKERS)]
+    for scenario, label in zip(SCENARIOS, LABELS):
+        fig, ax = plt.subplots(figsize=(10, 4.5), layout="constrained")
+        for i, method in enumerate(MANUSCRIPT_METHODS, 1):
+            series = [r[field] for r in groups.get((scenario, method), []) if r[field] != ""]
+            manuscript_box(ax, series, i, palette[method])
+        for boundary in (4.5, 6.5, 8.5, 9.5):
+            ax.axvline(boundary, color="#dedede", linewidth=.65, zorder=0)
+        ax.set(xlim=(.5, 12.5), ylabel=ylabel, axisbelow=True)
+        ax.set_xticks(range(1, 13), [wrapped.get(m, m) for m in MANUSCRIPT_METHODS], fontsize=9)
+        ax.set_title(label, loc="left", fontweight="bold")
+        ax.grid(axis="y", color="#e3e3e3", linewidth=.65)
+        positive_log(ax, values)
+        if values and min(values) > 0:
+            ax.set_ylim(min(values) / 1.28, max(values) * 1.28)
+        fig.legend(handles=handles, ncols=6, frameon=False, loc="outside lower center")
+        save(fig, directory, f"{stem}_{scenario}")
+        plt.close(fig)
+
+    fig, ax = plt.subplots(figsize=(7.5, 3.4), layout="constrained")
+    for i, scenario in enumerate(SCENARIOS, 1):
+        series = [r[field] for r in groups.get((scenario, "Continuous-ECD"), []) if r[field] != ""]
+        manuscript_box(ax, series, i, palette["Continuous-ECD"])
+    ax.set(xlim=(.5, 4.5), ylabel=ylabel, axisbelow=True)
+    ax.set_xticks(range(1, 5), LABELS)
+    ax.set_title(METHOD_LABELS["Continuous-ECD"], loc="left", fontweight="bold")
+    ax.grid(axis="y", color="#e3e3e3", linewidth=.65)
+    save(fig, directory, f"{stem}_ecd_detail")
+    plt.close(fig)
 
 
 def save(fig, directory, stem):
@@ -52,26 +109,15 @@ def main():
         (STAGES[1], "01_inverse_runtime", "Inverse reconstruction (s)"),
         (TOTAL, "02_total_runtime", "Total computational time (s)"),
     ):
-        fig, ax = plt.subplots(figsize=(12, 4.5), layout="constrained")
-        for offset, scenario in enumerate(SCENARIOS):
-            series = [[r[field] for r in groups.get((scenario, m), []) if r[field] != ""] for m in METHODS]
-            positions = [i + (offset - 1.5) * .19 for i in range(len(METHODS))]
-            boxplot(ax, series, positions, COLORS[scenario], .16)
-        ax.set_xticks(range(len(METHODS)), METHODS, rotation=32, ha="right")
-        ax.set(ylabel=label)
-        positive_log(ax, [row[field] for row in units if row[field] != ""])
-        ax.grid(axis="y", alpha=.2)
-        ax.legend(handles=legend, ncols=4, frameon=False, loc="upper center", bbox_to_anchor=(.5, 1.14))
+        manuscript_runtime(plt, Line2D, groups, units, field, label, directory, stem)
         write_csv(directory / f"{stem}.csv", (*fields, field), units)
-        save(fig, directory, stem)
-        plt.close(fig)
 
     fig, axes = plt.subplots(1, 3, figsize=(11, 4.1), layout="constrained")
     for ax, field, heading in zip(axes, STAGES, STAGE_LABELS):
         for position, scenario in enumerate(SCENARIOS):
             boxplot(ax, [[r[field] for r in units if r["scenario"] == scenario and r[field] != ""]],
                     [position], COLORS[scenario], .55)
-        ax.set_xticks(range(4), ("Within", "No-warp", "fsaverage", "Avg-Seven"), rotation=35, ha="right")
+        ax.set_xticks(range(4), LABELS, rotation=35, ha="right")
         ax.set(title=heading, ylabel="Wall time (s)")
         positive_log(ax, [row[field] for row in units if row[field] != ""])
         ax.grid(axis="y", alpha=.2)
@@ -96,7 +142,7 @@ def main():
     ax.set(xlabel="Median inverse reconstruction (s)", ylabel="Median archived-policy distance (mm)")
     ax.grid(alpha=.18)
     ax.legend(handles=legend, ncols=2, frameon=False)
-    method_handles = [Line2D([], [], linestyle="none", color="#333333", marker=marker, label=method)
+    method_handles = [Line2D([], [], linestyle="none", color="#333333", marker=marker, label=METHOD_LABELS.get(method, method))
                       for method, marker in zip(METHODS, markers)]
     fig.legend(handles=method_handles, loc="outside right center", frameon=False)
     write_csv(directory / "04_distance_runtime.csv",
